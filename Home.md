@@ -1,4 +1,4 @@
-Welcome to the CoCoA wiki! It also exists the french Version of the CoCoA wiki [[FR:Home]].
+Welcome to the CoCoA wiki! It also exists the [[FR:Home|french Version of the CoCoA wiki]].
 
 Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
