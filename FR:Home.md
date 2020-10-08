@@ -1,4 +1,4 @@
-Bienvenue au wiki Cocoa version française. Il existe aussi la version anglaise [[Home]].
+Bienvenue au wiki Cocoa version française. Il existe aussi la [[Home|version en anglais]].
 
 Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
