@@ -1,4 +1,4 @@
-Bienvenue au wiki Cocoa version française. Il existe aussi la [[Home|version en anglais]].
+Bienvenue au wiki Cocoa version française <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/FR.png" height="16px" alt="drapeau FR" />. Il existe aussi la [[version en anglais|Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/UK.png" height="16px" alt="UK flag" />.
 
 Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
