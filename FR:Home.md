@@ -1,5 +1,10 @@
 Bienvenue au wiki Cocoa version française <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/FR.png" height="16px" alt="drapeau FR" />. Il existe aussi la [[version en anglais|Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/UK.png" height="16px" alt="UK flag" />.
 
+## Nota 
+Dans Cocoa, si le step0 c'est faire des plots sans réfléchir. Le step2 de faire des trucs avec les dataframes et le step3 aller loin dans le code… le step1 serait de manipuler les arrays. Et là, on ne peut facilement faire de cuts en temps ai-je l'impression. Je me trompe ?
+
+## Intro
+
 Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
 As physicists working at CERN experiments, used to dealing with big data, we wish to share our knowledge in statistics to the greatest number of people for Covid-19 analysis. Data mining and statistics should help people learn about the most important subject of current history. For this purpose we have designed the COvid COlab Analysis project, aka COCOA. COCOA will provide open source online statistical tools with a simple user interface and simple modelization schemes. COCOA is based on the Google Colab infrastructure which supplies a popular Python Notebook framework. This gives the opportunity to have multi-user code editing and huge computing infrastructure (included GPU for future Deep Learning Covid-19 analysis). Moreover an original analysis based on particle physics analysis is under development and should be available soon in COCOA.
