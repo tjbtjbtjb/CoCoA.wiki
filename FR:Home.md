@@ -6,9 +6,20 @@ Bienvenue au wiki Cocoa version française <img src="https://github.com/tjbtjbtj
 Il s'agit de proposer au plus grand nombre (grand public non spécialiste, élèves du secondaire, étudiantes et étudiants, journalistes scientifiques, mais aussi scientifiques non spécialistes des méthodes informatiques d'accès aux données) un outil simple et pratique d'étude de données : accès aux données brutes, représentation de séries temporelles, de cartes. 
 Il est ensuite aisé d'effectuer des analyses simples mais aussi plus complexes. Les problèmes d'accès aux bases, d'unification des méthodes, de géo-localisation des données sont assurés par CoCoA. 
 
-## Origine
+<center>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Panneau_travaux.svg/1164px-Panneau_travaux.svg.png" height="150px" />
+
+Attention, page en cours de rédaction.
+***
+</center>
+
+
+
+
+## Origines
 
 Le projet CoCoA a vu le jour 
+Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
 Avril/octobre 2020
 
