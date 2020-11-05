@@ -2,19 +2,25 @@ Bienvenue au wiki Cocoa version française <img src="https://github.com/tjbtjbtj
 
 # Introduction 
 
+<img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/cocoa_640_320.png" height="100px" alt="CoCoA flag" align=bottom /> Le projet CoCoA (Covid Collaborative Analysis) propose un environnement logiciel <a href="https://www.python.org/">Python™</a> d'accès simplifié et unifié à différentes bases de données concernant le <a href="https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub">Covid19</a>. 
+Il s'agit de proposer au plus grand nombre (grand public non spécialiste, élèves du secondaire, étudiantes et étudiants, journalistes scientifiques, mais aussi scientifiques non spécialistes des méthodes informatiques d'accès aux données) un outil simple et pratique d'étude de données : accès aux données brutes, représentation de séries temporelles, de cartes. 
+Il est ensuite aisé d'effectuer des analyses simples mais aussi plus complexes. Les problèmes d'accès aux bases, d'unification des méthodes, de géo-localisation des données sont assurés par CoCoA. 
+
+## Origine
+
 Le projet CoCoA a vu le jour 
 
-![CoCoA Logo](/misc/cocoa_640_320.png)
-
-Vous lisez actuellement la version <img src="/misc/FR.png" height="14px" alt="UK flag" /> du *Readme* de <a href="https://github.com/tjbtjbtjb/CoCoA">CoCoA</a>. Il existe également <a href="README.md">la version <img src="/misc/UK.png" height="14px" alt="FR flag" /></a>.
-
 Avril/octobre 2020
+
+## Auteurs
 
 * Tristan Beau - [UFR de Physique](https://physique.u-paris.fr/) - [Université de Paris](http://u-paris.fr) - [laboratoire LPNHE](http://lpnhe.in2p3.fr/)
 * Julien Browaeys - [UFR de Physique](https://physique.u-paris.fr/) - [Université de Paris](http://u-paris.fr) - [laboratoire MSC](http://www.msc.univ-paris-diderot.fr/)
 * Olivier Dadoun - [CNRS](http://cnrs.fr)/[IN2P3](http://www.in2p3.fr) - [laboratoire LPNHE](http://lpnhe.in2p3.fr/)
 
-Le projet CoCoA (Covid Collaborative Analysis) propose un environnement logiciel Python™ d'accès simplifié et unifié à différentes bases de données concernant le Covid19. Il s'agit de proposer au plus grand nombre (grand public non spécialiste, élèves du secondaire, étudiantes et étudiants, journalistes scientifiques, mais aussi scientifiques non spécialistes des méthodes informatiques d'accès aux données) un outil simple et pratique d'étude de données : accès aux données brutes, représentation de séries temporelles, de cartes. Il est ensuite aisé d'effectuer des analyses simples mais aussi plus complexes. Les problèmes d'accès aux bases, d'unification des méthodes, de géo-localisation des données sont assurés par CoCoA. 
+## Licence
+
+# Utilisation
 
 Ainsi, en quelques lignes de code, avec peu voire pas de connaissance de Python™, nous pouvons produire un graphique ou une carte. Par exemple, après [installation de CoCoA](https://github.com/tjbtjbtjb/CoCoA/wiki/FR:Install) :
 
