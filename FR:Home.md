@@ -3,25 +3,15 @@ Bienvenue au wiki CoCoA version française <img src="https://github.com/tjbtjbtj
 # Introduction 
 
 <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/cocoa_640_320.png" height="100px" alt="CoCoA flag" align=bottom /> Le projet CoCoA (Covid Collaborative Analysis) propose un environnement logiciel <a href="https://www.python.org/">Python™</a> d'accès simplifié et unifié à différentes bases de données concernant le <a href="https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub">Covid19</a>. 
+
 Il s'agit de proposer au plus grand nombre (grand public non spécialiste, élèves du secondaire, étudiantes et étudiants, journalistes scientifiques, mais aussi scientifiques non spécialistes des méthodes informatiques d'accès aux données) un outil simple et pratique d'étude de données : accès aux données brutes, représentation de séries temporelles, de cartes. 
 Il est ensuite aisé d'effectuer des analyses simples mais aussi plus complexes. Les problèmes d'accès aux bases, d'unification des méthodes, de géo-localisation des données sont assurés par CoCoA. 
 
-<center>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Panneau_travaux.svg/1164px-Panneau_travaux.svg.png" height="150px" />
-
-Attention, page en cours de rédaction.
-***
-</center>
-
-
-
+Cet aspect géo-localisation (gestion des noms de pays ou de régions, possibilité de jointures sur des bases avec des description différentes, création de cartes) peut-être utilisé pour d'autres application en dehors des aspects données Covid19.
 
 ## Origines
 
-Le projet CoCoA a vu le jour 
-Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
-
-Avril/octobre 2020
+Le projet CoCoA a vu le jour initialement à partir de la participation en avril 2020 à l'hackathon organisé par UltraHack.org : https://ultrahack.org/covid-19datahack . Retenu en phase final mais non sorti vainqueur, le projet se veut _free_ et _opensource_ . Il continue d'évoluer depuis, son code est public ainsi que les `notebook` qui servent d'exemples d'utilisation.
 
 ## Auteurs
 
@@ -30,6 +20,17 @@ Avril/octobre 2020
 * Olivier Dadoun - [CNRS](http://cnrs.fr)/[IN2P3](http://www.in2p3.fr) - [laboratoire LPNHE](http://lpnhe.in2p3.fr/)
 
 ## Licence
+
+Le projet CoCoA est sous [licence MIT](https://github.com/tjbtjbtjb/CoCoA/blob/master/LICENSE) .
+
+
+<center>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Panneau_travaux.svg/1164px-Panneau_travaux.svg.png" height="150px" />
+
+Attention, page en cours de rédaction.
+***
+</center>
+
 
 # Utilisation
 
