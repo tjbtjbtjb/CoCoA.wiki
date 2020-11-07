@@ -31,17 +31,18 @@ Attention, page en cours de rédaction.
 ***
 </center>
 
+# Utilisation en quelques lignes
 
-# Utilisation
+Comme nous l'avons vu en introduciton, il s'agit de simplifier l'accès aux bases Covid19 disponibles et obtenir rapidement données, graphiques ou cartes. 
+C'est possible en quelques lignes de code, avec peu voire pas de connaissance de Python™. 
 
-Ainsi, en quelques lignes de code, avec peu voire pas de connaissance de Python™, nous pouvons produire un graphique ou une carte. Par exemple, après [installation de CoCoA](https://github.com/tjbtjbtjb/CoCoA/wiki/FR:Install) :
+Par exemple, après [installation de CoCoA](https://github.com/tjbtjbtjb/CoCoA/wiki/FR:Install) :
 
 ```
 import cocoa.cocoa as cc
 cc.plot(where=['France','Italy'],which='confirmed',what='Cumul')
 cc.map(where=['European Union','United kingdom'])
 ```
-
 produit d'une part le tracé de la série temporelle du nombre de cas confirmé pour deux pays (France et Italie), ou bien la carte des décès Covid au sein l'UE et du Royaume Uni. 
 
 <img src="/misc/cocoa_plot_example.png" height="180px"/> <img src="/misc/cocoa_map_example.png" height="180px" />
