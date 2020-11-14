@@ -1,8 +1,8 @@
-Bienvenue au wiki CoCoA version française <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/FR.png" height="16px" alt="drapeau FR" />. Il existe aussi la [[version en anglais|Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/UK.png" height="16px" alt="UK flag" />.
+Bienvenue au wiki CoCoA version française <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/docs/fig/FR.png" height="16px" alt="drapeau FR" />. Il existe aussi la [[version en anglais|Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/docs/fig/UK.png" height="16px" alt="UK flag" />.
 
 # Introduction 
 
-<img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/cocoa_640_320.png" height="100px" alt="CoCoA flag" align=bottom /> Le projet CoCoA (Covid Collaborative Analysis) propose un environnement logiciel <a href="https://www.python.org/">Python™</a> d'accès simplifié et unifié à différentes bases de données concernant le <a href="https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub">Covid19</a>. 
+<img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/docs/fig/cocoa_640_320.png" height="100px" alt="CoCoA flag" align=bottom /> Le projet CoCoA (Covid Collaborative Analysis) propose un environnement logiciel <a href="https://www.python.org/">Python™</a> d'accès simplifié et unifié à différentes bases de données concernant le <a href="https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub">Covid19</a>. 
 
 Il s'agit de proposer au plus grand nombre (grand public non spécialiste, élèves du secondaire, étudiantes et étudiants, journalistes scientifiques, mais aussi scientifiques non spécialistes des méthodes informatiques d'accès aux données) un outil simple et pratique d'étude de données : accès aux données brutes, représentation de séries temporelles, de cartes. 
 Il est ensuite aisé d'effectuer des analyses simples mais aussi plus complexes. Les problèmes d'accès aux bases, d'unification des méthodes, de géo-localisation des données sont assurés par CoCoA. 
@@ -38,7 +38,7 @@ C'est possible en quelques lignes de code, avec peu voire pas de connaissance de
 
 Par exemple, après [installation de CoCoA](https://github.com/tjbtjbtjb/CoCoA/wiki/FR:Install) :
 
-```
+```python
 import cocoa.cocoa as cc
 cc.plot(where=['France','Italy'],which='confirmed',what='Cumul')
 cc.map(where=['European Union','United kingdom'])
@@ -78,8 +78,7 @@ It allows the final user to use as simple methods as we can to get data, analyse
 
 If you're not interested in details, just want an efficient way to get data, that's the section you have to read and test. After one command for the `cocoa` installation with the `pip` tool, two `import` line of python, you just need two other lines of python in your notebook to get your first plot of data.
 
-```
-!pip install git+https://github.com/tjbtjbtjb/CoCoA.git
+```python!pip install git+https://github.com/tjbtjbtjb/CoCoA.git
 import cocoa.covid19 as cc
 import matplotlib.pyplot as plt
 p=cc.Parser()
