@@ -1,4 +1,4 @@
-Welcome to the CoCoA wiki in <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/UK.png" height="16px" alt="UK flag" />! It also exists the [[french Version of the CoCoA wiki|FR:Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/misc/FR.png" height="16px" alt="drapeau FR" />.
+Welcome to the CoCoA wiki in <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/docs/fig/UK.png" height="16px" alt="UK flag" />! It also exists the [[french Version of the CoCoA wiki|FR:Home]] <img src="https://github.com/tjbtjbtjb/CoCoA/raw/master/docs/fig/FR.png" height="16px" alt="drapeau FR" />.
 
 Initial project was submitted to the hackathon https://ultrahack.org/covid-19datahack .
 
@@ -15,7 +15,7 @@ It allows the final user to use as simple methods as we can to get data, analyse
 
 If you're not interested in details, just want an efficient way to get data, that's the section you have to read and test. After one command for the `cocoa` installation with the `pip` tool, two `import` line of python, you just need two other lines of python in your notebook to get your first plot of data.
 
-```
+```python
 !pip install git+https://github.com/tjbtjbtjb/CoCoA.git
 import cocoa.covid19 as cc
 import matplotlib.pyplot as plt
@@ -28,7 +28,7 @@ Data is extracted through p.getStats(...) which takes in several arguments such 
 
 Two example follow, including a semi-logarithmic plot to exhibit exponential growth in the first stages (pre-confinement).
 
-```
+```python
 plt.plot(p.getStats(country='France',which='deaths',type='Diff'))
 plt.show()
 plt.semilogy(p.getStats(country=['France','Italy','Spain'],which='confirmed',type='Cumul'))
@@ -38,7 +38,7 @@ plt.show()
 The country list is available through a command `p.getCountries()`
 
 Which dataset are available ? 
-```
+```python
 p.which_data_list
 ```
 → `['deaths', 'confirmed', 'recovered']`
